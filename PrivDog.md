@@ -6,7 +6,7 @@ On self-signed certificates it will break the connection and/or replace it with 
 
 # Affiliation
 
-COMODO bundled it
+13:36:13 <+ig> The original HN poster who reported the issue got privdog via comodo internet security, might be worth asking them what version they have or if they still have the installer
 
 https://archive.today/6egmG
 https://archive.today/moGOm
