@@ -2,7 +2,7 @@
 
 **Completely disables SSL verification**, will accept any CA https://imgur.com/a/5eXtV
 
-On self-signed certificates it will break the connection and/or add the CA to the trust store (!?)
+On self-signed certificates it will break the connection and/or replace it with a 512 bit rsa selfsigned cert that is then added to the ie root store (!?) - might be vulnerable for persistency - to look into
 
 # Affiliation
 
