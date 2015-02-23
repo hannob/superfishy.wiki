@@ -14,6 +14,8 @@ https://archive.today/L11dI
 https://archive.today/TZhPC
 https://archive.today/8jeQd
 
+CNET https://archive.today/1hzmC
+
 # First report
 
 https://news.ycombinator.com/item?id=9089836
