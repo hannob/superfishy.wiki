@@ -5,3 +5,5 @@ https://twitter.com/jjarmoc/status/568959730401415169
 02:08:50 <+ian> avast and kaspersky both do TLS interception, but I haven't verified if they're unique/do correct server cert checks
 
 A pile of VPN softwares.
+
+ActivTrak
