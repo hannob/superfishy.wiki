@@ -1,6 +1,8 @@
 # Broken?
 
-**Completely disables SSL verification**
+**Completely disables SSL verification**, will accept any CA https://imgur.com/a/5eXtV
+
+On self-signed certificates it will break the connection and/or add the CA to the trust store (!?)
 
 # Affiliation
 
