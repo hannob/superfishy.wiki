@@ -23,7 +23,7 @@ List of fake signers observed by Facebook:
 * ESET, spol. s r. o. 
 * BullGuard Ltd.
 * Kaspersky Lab ZAO / Kaspersky Lab
-* Sendori, Inc
+* Sendori, Inc **Confirmed Komodia**
 * Fortinet Ltd. / Fortinet 
 * EasyTech 
 * NetSpark 
@@ -36,3 +36,26 @@ List of fake signers observed by Facebook:
 * Target Corporation 
 * DefenderPro 
 * ParentsOnPatrol 
+
+List of Fake signers observed using a Flash test run on adnetworks:
+(http://cryptome.org/2014/07/tls-proxies-ff.pdf)
+
+* 1 Bitdefender 4,788
+* 2 PSafe Tecnologia S.A. 1,200
+* 3 Sendori Inc 966 **Confirmed Komodia**
+* 4 ESET spol. s r. o. 927
+* 6 Kaspersky Lab ZAO 589
+* 7 Fortinet 310
+* 8 Kurupira.NET 267 **Confirmed Komodia**
+* 9 POSCO 167
+* 10 Qustodio 109 **Confirmed Komodia**
+* 11 WebMakerPlus Ltd 95
+* 12 Southern Company Services 62
+* 13 NordNet 61
+* 14 Target Corporation 52
+* 15 DigiCert Inc 49
+* 16 ContentWatch, Inc. 42
+* 17 NetSpark, Inc. 42
+* 18 Sweesh LTD 39
+* 19 IBRD 26
+* 20 Cloud Services 23
