@@ -29,9 +29,9 @@ List of fake signers observed by Facebook:
 * NetSpark 
 * Elitecore
 * ContentWatch, Inc 
-* Kurupira.NET** -> Confirmed Komodia**
+* Kurupira.NET **Confirmed Komodia**
 * Netbox Blue / Netbox Blue Pty Ltd 
-* Qustodio ** -> Confirmed Komodia**
+* Qustodio **Confirmed Komodia**
 * Nordnet 
 * Target Corporation 
 * DefenderPro 
