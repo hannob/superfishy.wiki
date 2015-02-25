@@ -28,7 +28,7 @@ List of fake signers observed by Facebook:
 * EasyTech 
 * NetSpark 
 * Elitecore
-* ContentWatch, Inc 
+* ContentWatch, Inc **NetNanny - appears to use same root cert across installs for signing MITM / Not Komodia** 
 * Kurupira.NET **Confirmed Komodia**
 * Netbox Blue / Netbox Blue Pty Ltd 
 * Qustodio **Confirmed Komodia**
@@ -54,7 +54,7 @@ List of Fake signers observed using a Flash test run on adnetworks:
 * 13 NordNet 61
 * 14 Target Corporation 52
 * 15 DigiCert Inc 49
-* 16 ContentWatch, Inc. 42
+* 16 ContentWatch, Inc. 42 **NetNanny - appears to use same root cert across installs for signing MITM / Not Komodia** 
 * 17 NetSpark, Inc. 42
 * 18 Sweesh LTD 39
 * 19 IBRD 26
